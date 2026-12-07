@@ -1,4 +1,4 @@
 interface:
   display_name: "Document Compare"
-  short_description: "LLM-ready Beyond Compare reports"
-  default_prompt: "Use $document-compare to compare these files with JSONL output and summarize the changes."
+  short_description: "File diffs and native Word redlines"
+  default_prompt: "Use $document-compare to compare these files and summarize the changes."
